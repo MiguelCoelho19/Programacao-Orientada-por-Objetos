@@ -1,0 +1,151 @@
+O quadrado mais esquerda e acima do 
+bloco vai ser colocado nesta posição
+
+|0|A|B|C|D|E|F|G|H|I|
+|1|.|.|.|.|.|.|.|.|.|
+|2|.|.|.|.|.|.|.|.|.|
+|3|.|.|.|.|.|.|.|.|.|
+|4|.|.|.|.|.|.|.|.|.|
+|5|.|.|.|.|.|.|.|.|.|
+|6|.|.|.|.|.|.|.|.|.|
+|7|.|.|.|.|.|.|.|.|.|
+|8|.|.|.|.|.|.|.|.|.|
+|9|.|.|.|.|.|.|.|.|.|
+
+modo basico
+-----(A-I, 1-6)(A-F, 1-9)
+%
+#          ou %### 
+#
+#
+-----(A-H, 1-8)
+%# 
+##
+-----(A-G, 1-8)(A-G, 2-9)(A-H, 1-7)(A-H, 2-8)
+%##     ou  #       ou %          #
+ #         %##         ##     ou %#
+                       #          #
+-----(A-H, 1-7)(A-H, 1-7)(A-G, 1-8)(A-G, 2-9)
+%     %#
+#      #    %##      #
+## ou  # ou #   ou %##
+-----(A-H, 3-9)(A-H, 1-7)(A-G, 1-8)(A-G, 1-8)
+ #    %#
+ #    #     %##    #
+%# ou #  ou   # ou ##%
+-----(A-H, 1-7)(A-G, 2-9)
+%    
+##     ##
+ # ou %#
+-----(A-H, 2-8)(A-G, 1-8)
+ #    
+%#    %#
+#  ou  ##
+
+modo avançado
+-----(TODAS)
+%
+-----(A-H, 1-9)(A-I, 1-8)
+%# ou %
+      #
+-----(A-G, 1-9)(A-I, 1-7)
+%## ou  %
+	#
+	#
+-----(A-H, 1-8)(A-H, 1-8)(A-H, 1-8)(A-H, 2-9)
+%     %#    %#	   #
+## ou #  ou  # ou %#
+-----(A-G, 1-7)(A-G, 1-7)(A-G, 1-7)(A-G, 3-9)
+%	%##	%##	 #
+#         #     #	 #
+###  ou   #  ou #   ou %##
+-----(A-G, 3-9)(A-G, 1-7)(A-G, 1-7)(A-G, 2-8)
+ #	%##	%	 #
+ #       #      ###    %##
+%##  ou  #  ou  #   ou   #
+-----(A-G, 1-7)
+%##
+###
+###
+
+
+POR CADA RONDA  3 blocos em qualquer rotaçao (linhas, colunas, blocos limpos depois)
+cada quadrado vale 1-2 ou ser posto
+cada quadrado vale 4 ao ser limpo
+cada bloco vale 10 ao ser limpo
+
+possivel de gravar e continuar depois?
+guarda TOP 10 melhor pontuaçao de cada jogador?
+regista nome, pontos, data, hora?
+jogo e jogador sao pontuaveis?
+
+SAVE guarda o jogo em execuçao?
+CANCEL cancelar o jogo?
+
+aplicaçao inicia a peguntar o nome do jogador
+
+--------------------------------------------------------------------------
+menu inicial
+**************************
+Olá MCC 
+ 
+1 – Iniciar novo jogo
+2 – Abrir jogo
+3 – Mostrar pontuações pessoais
+4 – Ranking
+0 – Sair 
+**************************
+--------------------------------------------------------------------------
+menu apos "Iniciar novo jogo"
+**************************
+1 – Iniciar novo jogo – modo básico
+2 – Iniciar novo jogo – modo avançado
+0 - Voltar 
+**************************
+--------------------------------------------------------------------------
+menu apos "Mostrar pontuações pessoais"
+**************************
+# –    data    HO:RA – pontos
+3 – 27/04/2020 16:32 - 125
+2 – 27/04/2020 16:12 - 102
+1 – 27/04/2020 15:56 - 72
+**************************
+--------------------------------------------------------------------------
+menu apos "Ranking"
+**************************
+# – jogador –    data    HO:RA – pontos
+1 – mendes  – 23/04/2020 10:43 – 999999999
+2 – MCC     – 27/04/2020 16:12 – 125
+**************************
+--------------------------------------------------------------------------
+aspeto do jogo
+************************** 
+		0|A|B|C|D|E|F|G|H|I
+		1|.|.|.|.|.|.|.|.|.
+		2|.|.|.|.|.|.|.|.|.
+		3|.|.|.|.|.|.|.|.|.
+		4|.|.|.|.|.|.|.|.|.
+		5|.|.|.|.|.|.|.|.|.
+		6|.|.|.|.|.|.|.|.|.
+		7|.|.|.|.|.|.|.|.|.
+		8|.|.|.|.|.|.|.|.|.
+		9|.|.|.|.|.|.|.|.|. 
+Blocos a jogar:
+Bloco A
+
+  #
+### 
+ 
+Bloco B
+
+#
+##
+ #
+
+Bloco C
+ #
+##
+ # 
+ 
+Indique a próxima jogada (Bloco-ColunaLinha): A-G9
+**************************
